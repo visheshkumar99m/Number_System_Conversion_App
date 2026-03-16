@@ -1,0 +1,70 @@
+@media screen and (min-width: 481px )
+        {
+            .another{
+                padding-left: 150px;
+            }
+            #num,#tofrom,#tobase{
+            width: 60%;
+            height: 20px;
+            }
+            #sub,#re{
+                width: 25%;
+                height: 25px;
+            }
+            #re{
+                margin-left: 35px;
+            }
+            #area{
+                border: 1px solid black;
+                width: 60%;
+                height: 100px;
+                background-color: white;
+            }
+            .main{
+                border: 2px solid black;
+                width: 40%;
+                height: 400px;
+                margin-left: auto;
+                margin-right: auto;
+                background-color: bisque;
+                border-radius: 10px;
+            }
+        }
+        @media screen and (max-width:480px){
+            body{
+                background-color: bisque;
+            }
+            .main{
+                width: 100%;
+            }
+            #tofrom,#tobase{
+                width: 100%;
+                height: 30px;
+            }
+            #num{
+                width: 98%;
+                height: 20px;
+            }
+            #sub,#re{
+                width: 48%;
+                height: 30px;
+            }
+            #area{
+                border: 1px solid black;
+                width: 100%;
+                height: 105px;
+                border-radius: 10px;
+                background-color: white;
+            }
+        }
+        .headone{
+            text-align: center;
+            font-size: 45px;
+            background-image: linear-gradient(to right,red,yellow);
+            -webkit-background-clip: text;
+            background-color: text;
+            color: transparent;
+        }
+        span{
+            font-size: 25px;
+        }
